@@ -1,1 +1,1 @@
-AsRatingMail (C) 2020 AE
+AsRatingMail (C) 2019 AE
